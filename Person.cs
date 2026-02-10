@@ -11,5 +11,8 @@ public class Person {
       this.age = age;
    }
 
-   // Add your code here
+   public override string? ToString(){
+      return $"first name: {firstName}, last name: {lastName}, age: {age}";
+   }
+
 }
